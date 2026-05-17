@@ -1,0 +1,29 @@
+﻿# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Data science / notebooks
+.ipynb_checkpoints/
+
+# ESP-IDF / CMake
+**/build/
+**/sdkconfig.old
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
